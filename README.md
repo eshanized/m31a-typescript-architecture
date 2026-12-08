@@ -14,7 +14,15 @@ An M31A extension packaging two complementary engineering skills from [Seth Hobs
 m31a extensions install https://github.com/eshanized/m31a-typescript-architecture
 ```
 
-Or browse and install interactively inside M31A via `/extensions explore`.
+View on the [M31A Extension Catalogue](https://m31a.tonmoyinfrastructure.org/extensions/m31a-typescript-architecture) or browse interactively inside M31A via `/extensions explore`.
+
+Manage the installed extension with:
+
+```bash
+m31a extensions list
+m31a extensions update m31a-typescript-architecture
+m31a extensions uninstall m31a-typescript-architecture
+```
 
 ## Usage Examples
 
